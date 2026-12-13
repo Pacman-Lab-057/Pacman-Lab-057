@@ -131,6 +131,16 @@ Automatically updated through GitHub Actions.
 
 <!-- PROJECTS:START -->
 
+### [Local-GPT-setup](https://github.com/Pacman-Lab-057/Local-GPT-setup)
+My Local GPT on Linux/Windows Installation Guide
+
+**Language:** Not specified · ⭐ 0 · 🍴 0
+
+### [Devops](https://github.com/Pacman-Lab-057/Devops)
+Complete Guide to Devops 2026 tools
+
+**Language:** Not specified · ⭐ 0 · 🍴 0
+
 
 <!-- PROJECTS:END -->
 
